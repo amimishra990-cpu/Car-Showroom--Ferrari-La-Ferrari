@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ferrari-black: #0B0B0B;
+  --color-ferrari-red: #DC0000;
+  --color-ferrari-dark-red: #8B0000;
+  --color-ferrari-gold: #D4AF37;
+  --color-carbon-gray: #1f1f1f;
+  --color-carbon-light: #2a2a2a;
+  
+  --font-orbitron: var(--font-orbitron);
+  --font-rajdhani: var(--font-rajdhani);
+}
+
+:root {
+  --ferrari-black: #0B0B0B;
+  --ferrari-red: #DC0000;
+  
+  /* Smooth scrolling for the whole page */
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--ferrari-black);
+  font-family: var(--font-rajdhani), sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-orbitron), sans-serif;
+}
